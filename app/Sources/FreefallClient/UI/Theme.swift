@@ -13,10 +13,11 @@ public enum Theme {
     }
 
     public enum Palette {
-        public static let canopy = dynamic(0xFF6233, 0xFF7246)
-        public static let canopyHi = dynamic(0xFF8F61, 0xFF9C73)
-        public static let canopyDeep = dynamic(0xE34A1C, 0xF0582B)
-        public static let canopySoft = dynamic(0xFF6233, 0xFF7246, la: 0.12, da: 0.16)
+        // HiveOp cyan (was Freefall orange 0xFF6233), so the cursor reads as HiveOp in control.
+        public static let canopy = dynamic(0x00B8E6, 0x00D4FF)
+        public static let canopyHi = dynamic(0x5CD9FF, 0x66E3FF)
+        public static let canopyDeep = dynamic(0x0090B8, 0x00A8D6)
+        public static let canopySoft = dynamic(0x00B8E6, 0x00D4FF, la: 0.12, da: 0.16)
         public static let sky = dynamic(0x5E9BFF, 0x7EAFFF)
         public static let hold = dynamic(0xF2A600, 0xFFBB2E)
         public static let holdDeep = dynamic(0xD48A00, 0xE8A010)
